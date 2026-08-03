@@ -1,6 +1,5 @@
 node_modules/
 npm-debug.log*
-.env
 *.log
 dist/
 build/
@@ -41,3 +40,4 @@ frontend/BlogContent(HTML)/
 /extra
 backend - Shortcut.lnk
 Reservedfrontend/public/wallpapers/
+config.bat
