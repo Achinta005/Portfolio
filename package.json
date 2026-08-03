@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "doppler run --config dev -- next dev",
-    "build": "next build",
-    "start:dev": "doppler run --config dev -- cross-env-shell \"next start -p %PORTFOLIO_PORT%\"",
-    "start:prod": "doppler run --config prod -- cross-env-shell \"next start -p %PORTFOLIO_PORT%\"",
+    "dev": "node init && doppler run --config dev -- next dev",
+    "build": "node init && next build",
+    "start:dev": "node init && doppler run --config dev -- cross-env-shell \"next start -p %PORTFOLIO_PORT%\"",
+    "start:prod": "node init && doppler run --config prod -- cross-env-shell \"next start -p %PORTFOLIO_PORT%\"",
     "lint": "next lint",
     "postbuild": "next-sitemap",
     "vercel-build": "npm install --legacy-peer-deps && next build",
-    "all": "next dev -H 0.0.0.0" 
+    "all": "next dev -H 0.0.0.0"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.7",
